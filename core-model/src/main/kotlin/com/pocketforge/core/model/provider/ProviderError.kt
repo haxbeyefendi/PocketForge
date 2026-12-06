@@ -1,0 +1,41 @@
+package com.pocketforge.core.model.provider
+
+enum class ProviderErrorKind {
+    INVALID_API_KEY,
+    UNAUTHORIZED,
+    FORBIDDEN,
+    MODEL_NOT_FOUND,
+    MODEL_ACCESS_DENIED,
+    QUOTA_EXCEEDED,
+    RATE_LIMITED,
+    PAYMENT_REQUIRED,
+    INSUFFICIENT_CREDITS,
+    ORGANIZATION_RESTRICTED,
+    INVALID_REQUEST,
+    CONTEXT_TOO_LARGE,
+    SERVER_ERROR,
+    NETWORK_ERROR,
+    TIMEOUT,
+    EFFORT_UNSUPPORTED,
+    EFFORT_LEVEL_UNSUPPORTED,
+    REASONING_NOT_SUPPORTED,
+    TRIAL_LIMIT_REACHED,
+    TRIAL_RATE_LIMITED,
+    TRIAL_TOKEN_INVALID_OR_EXPIRED,
+    TRIAL_MODEL_NOT_ALLOWED,
+    GATEWAY_UNAVAILABLE,
+    OFFLINE,
+    UNKNOWN,
+}
+
+data class ProviderError(
+    val kind: ProviderErrorKind,
+    val httpStatus: Int?,
+    val providerErrorCode: String?,
+    val userMessage: String,
+    val technicalDetail: String?,
+    val retryable: Boolean,
+    val retryAfterSeconds: Long?,
+    val modelId: String?,
+    val providerProfileId: String?,
+)

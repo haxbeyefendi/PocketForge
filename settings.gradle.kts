@@ -1,0 +1,30 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "PocketForge"
+
+include(
+    ":app",
+    ":core-model",
+    ":core-agent",
+    ":provider-api",
+    ":tools",
+    ":data",
+    ":skills",
+    ":connectivity",
+    ":safety",
+    ":trial",
+)

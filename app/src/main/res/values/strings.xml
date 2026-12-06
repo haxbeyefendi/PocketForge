@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketForge</string>
+    <string name="scaffold_body">UI shell ready. Chat, providers, tools, and safety screens arrive in later phases.</string>
+
+    <!-- Icon-only action content descriptions -->
+    <string name="action_send_message">Send message</string>
+    <string name="action_stop_generation">Stop generating</string>
+    <string name="action_new_chat">New chat</string>
+    <string name="action_session_history">Open session history</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_provider_setup">Provider setup</string>
+    <string name="action_model_picker">Open model picker</string>
+    <string name="action_model_picker_selected">Open model picker. Current model: %1$s</string>
+    <string name="action_refresh_models">Refresh models</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_regenerate">Regenerate response</string>
+    <string name="action_edit">Edit message</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_attach_file">Attach file</string>
+    <string name="action_open_workspace">Open workspace</string>
+    <string name="action_command_palette">Open command palette</string>
+    <string name="action_skills">Skills</string>
+    <string name="action_safety">Safety settings</string>
+    <string name="action_account">Account</string>
+    <string name="action_show_api_key">Show API key</string>
+    <string name="action_hide_api_key">Hide API key</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_view_diff">View diff</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_more_options">More options</string>
+    <string name="action_offline">Offline</string>
+    <string name="action_trial_limit">Trial limit reached</string>
+    <string name="action_error">Error</string>
+    <string name="action_success">Success</string>
+
+    <!-- Chat input -->
+    <string name="chat_input_placeholder">Message PocketForge</string>
+    <string name="chat_input_description">Message input</string>
+
+    <!-- Icon + text action labels -->
+    <string name="button_retry">Retry</string>
+    <string name="button_open_network_settings">Open network settings</string>
+    <string name="button_add_api_key">Add API key</string>
+    <string name="button_enter_model_id">Enter model ID manually</string>
+    <string name="button_test_connection">Test connection</string>
+    <string name="button_save_provider">Save provider</string>
+    <string name="button_approve">Approve</string>
+    <string name="button_reject">Reject</string>
+    <string name="button_install_skill">Install skill</string>
+    <string name="button_enable_skill">Enable skill</string>
+    <string name="button_disable_skill">Disable skill</string>
+    <string name="button_delete_provider">Delete provider</string>
+    <string name="button_update_app">Update app</string>
+
+    <!-- Provider setup -->
+    <string name="provider_setup_title">Providers</string>
+    <string name="provider_add_title">Add provider</string>
+    <string name="provider_edit_title">Edit provider</string>
+    <string name="provider_add_body">Start from a preset or configure a custom endpoint.</string>
+    <string name="provider_saved_title">Saved providers</string>
+    <string name="provider_empty_title">No providers yet</string>
+    <string name="provider_empty_body">Add a preset or a custom endpoint to get started.</string>
+    <string name="provider_storage_footer">Provider profiles and encrypted API keys stay on this device.</string>
+    <string name="provider_custom_name">Custom / self-hosted</string>
+    <string name="provider_custom_subtitle">Any OpenAI-compatible, Anthropic-compatible, or custom HTTP endpoint.</string>
+    <string name="provider_duplicate_name">%1$s copy</string>
+    <string name="provider_section_provider">Provider</string>
+    <string name="provider_section_authentication">Authentication</string>
+    <string name="provider_section_advanced">Advanced</string>
+    <string name="provider_display_name_label">Display name</string>
+    <string name="provider_protocol_label">Protocol</string>
+    <string name="provider_base_url_label">Base URL</string>
+    <string name="provider_model_id_label">Model ID</string>
+    <string name="provider_auth_style_label">Auth header style</string>
+    <string name="provider_auth_header_name_label">Auth header name</string>
+    <string name="provider_custom_headers_label">Custom headers</string>
+    <string name="provider_timeout_label">Timeout (seconds)</string>
+    <string name="provider_context_window_label">Context window (tokens)</string>
+    <string name="provider_logo_url_label">Logo URL</string>
+    <string name="provider_api_key_label">API key</string>
+    <string name="provider_api_key_optional_label">API key (optional)</string>
+    <string name="provider_new_api_key_label">New API key</string>
+    <string name="provider_saved_key_title">Saved API key</string>
+    <string name="provider_key_saved">API key saved</string>
+    <string name="provider_key_missing">No API key saved</string>
+    <string name="provider_key_masked">API key ••••••••%1$s</string>
+    <string name="provider_card_key_status">%1$s · %2$s</string>
+    <string name="provider_enabled">Enabled</string>
+    <string name="provider_disabled">Disabled</string>
+    <string name="provider_protocol_openai_compatible">OpenAI-compatible</string>
+    <string name="provider_protocol_anthropic_messages">Anthropic Messages</string>
+    <string name="provider_protocol_custom_http">Custom HTTP</string>
+    <string name="provider_auth_bearer">Bearer token</string>
+    <string name="provider_auth_x_api_key">X-API-Key header</string>
+    <string name="provider_auth_custom">Custom header</string>
+    <string name="provider_preset_subtitle">%1$s · %2$s</string>
+    <string name="provider_test_endpoint">Connection test: %1$s</string>
+    <string name="provider_base_url_help">HTTPS required. HTTP is allowed for localhost only.</string>
+    <string name="provider_model_id_help">Exact provider model identifier.</string>
+    <string name="provider_api_key_storage_help">Stored encrypted on this device.</string>
+    <string name="provider_auth_header_name_help">Header name used with the custom auth style.</string>
+    <string name="provider_custom_headers_help">One Name: Value header per line. Auth headers are set above.</string>
+    <string name="provider_timeout_help">5 to 600 seconds. Default 60.</string>
+    <string name="provider_context_window_help">Optional. 1,024 to 16,000,000 tokens.</string>
+    <string name="provider_logo_url_help">Optional HTTPS image URL.</string>
+    <string name="provider_delete_title">Delete %1$s?</string>
+    <string name="provider_delete_body">The encrypted API key for this provider is removed from this device too.</string>
+
+    <string name="button_add_provider">Add provider</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_edit_provider">Edit provider</string>
+    <string name="button_duplicate_provider">Duplicate provider</string>
+    <string name="button_enable_provider">Enable provider</string>
+    <string name="button_disable_provider">Disable provider</string>
+    <string name="button_replace_api_key">Replace key</string>
+    <string name="button_use_saved_key">Use saved key</string>
+    <string name="button_saving_provider">Saving…</string>
+    <string name="button_testing_connection">Testing…</string>
+    <string name="action_provider_more">More options for %1$s</string>
+    <string name="action_provider_toggle">Enable or disable %1$s</string>
+
+    <!-- Provider connection test -->
+    <string name="connection_testing">Testing connection</string>
+    <string name="connection_testing_hint">Contacting the provider endpoint.</string>
+    <string name="connection_success">Connection successful</string>
+    <string name="connection_success_latency">Responded in %1$d ms</string>
+    <string name="connection_invalid_url">Invalid base URL</string>
+    <string name="connection_invalid_url_hint">Check the URL. Remote providers require HTTPS.</string>
+    <string name="connection_authentication_failed">Authentication failed</string>
+    <string name="connection_authentication_failed_hint">Check the API key and auth header style.</string>
+    <string name="connection_timeout">Connection timed out</string>
+    <string name="connection_timeout_hint">The provider did not respond in time.</string>
+    <string name="connection_network_unavailable">Network unavailable</string>
+    <string name="connection_network_unavailable_hint">Check your connection and try again.</string>
+    <string name="connection_provider_error">Provider error</string>
+    <string name="connection_provider_error_hint">The provider returned an error.</string>
+    <string name="connection_http_status">HTTP %1$d</string>
+    <string name="connection_redacted_details">Redacted details</string>
+
+    <!-- Provider validation -->
+    <string name="provider_error_required">Required</string>
+    <string name="provider_error_too_long">Too long</string>
+    <string name="provider_error_invalid_url">Enter a valid URL</string>
+    <string name="provider_error_insecure_url">Use HTTPS. HTTP is only allowed for localhost.</string>
+    <string name="provider_error_number">Enter a number</string>
+    <string name="provider_error_out_of_range">Out of range</string>
+    <string name="provider_error_auth_header">Enter a valid header name</string>
+    <string name="provider_error_custom_headers">Invalid custom headers</string>
+    <string name="provider_error_logo_url">Enter a valid HTTPS image URL</string>
+    <string name="provider_error_api_key">API key required</string>
+    <string name="provider_error_auth_header_required">Header name required</string>
+    <string name="provider_error_timeout_range">Use 5 to 600 seconds</string>
+    <string name="provider_error_context_range">Use 1,024 to 16,000,000 tokens</string>
+
+    <!-- Provider messages -->
+    <string name="provider_message_saved">Provider saved.</string>
+    <string name="provider_message_deleted">Provider deleted.</string>
+    <string name="provider_message_duplicated">Provider duplicated.</string>
+    <string name="provider_message_save_failed">Could not save provider.</string>
+    <string name="provider_message_delete_failed">Could not delete provider.</string>
+    <string name="provider_message_duplicate_failed">Could not duplicate provider.</string>
+    <string name="provider_message_toggle_failed">Could not update provider.</string>
+
+    <!-- Chat -->
+    <string name="chat_empty_title">Start a conversation</string>
+    <string name="chat_empty_body">Ask about code, errors, or a plan. Responses stream in as they arrive.</string>
+    <string name="chat_no_provider_title">Connect a provider</string>
+    <string name="chat_no_provider_body">Add a provider and model to start chatting. Keys stay encrypted on this device.</string>
+    <string name="chat_message_user">You</string>
+    <string name="chat_message_assistant">Assistant</string>
+    <string name="chat_thinking">Thinking…</string>
+    <string name="chat_streaming">Generating response</string>
+    <string name="chat_stopped">Stopped</string>
+    <string name="chat_code_block_label">Code</string>
+    <string name="chat_failure_needs_provider">Add a provider to send messages.</string>
+    <string name="chat_failure_unsupported_protocol">This provider uses a custom HTTP protocol, which does not support chat.</string>
+    <string name="chat_failure_unexpected">Something went wrong while contacting the provider.</string>
+    <string name="chat_failure_show_details">Show technical details</string>
+    <string name="chat_failure_hide_details">Hide technical details</string>
+
+    <!-- Offline banner (chat) -->
+    <string name="chat_offline_title">No available connection — your conversation is saved on this device.</string>
+    <string name="chat_offline_body">You can review previous messages, but new provider requests need an internet connection.</string>
+
+    <!-- Effort -->
+    <string name="effort_label">Effort: %1$s</string>
+    <string name="effort_sheet_title">Reasoning effort</string>
+    <string name="effort_low">Low</string>
+    <string name="effort_medium">Medium</string>
+    <string name="effort_high">High</string>
+    <string name="effort_xhigh">XHigh</string>
+    <string name="effort_max">Max</string>
+    <string name="effort_low_description">Fastest and most economical.</string>
+    <string name="effort_medium_description">Balanced quality and speed.</string>
+    <string name="effort_high_description">More thorough planning and debugging.</string>
+    <string name="effort_xhigh_description">Deep exploration for difficult tasks.</string>
+    <string name="effort_max_description">Maximum reasoning depth; slower and more expensive.</string>
+    <string name="effort_warning">Higher effort can use substantially more tokens and take longer.</string>
+    <string name="action_choose_effort">Choose reasoning effort</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_copy_code">Copy code</string>
+
+    <!-- Tool approval -->
+    <string name="approval_title">Approve action</string>
+    <string name="approval_notice">Review this action before it runs. Approving lets PocketForge proceed.</string>
+    <string name="approval_path_label">Path</string>
+    <string name="approval_size_label">Size</string>
+    <string name="approval_command_label">Command</string>
+    <string name="approval_risk_label">Risk: %1$s</string>
+    <string name="approval_risk_low">Low</string>
+    <string name="approval_risk_medium">Medium</string>
+    <string name="approval_risk_high">High</string>
+    <string name="approval_review_diff">Review diff</string>
+    <string name="approval_write_file">Write file</string>
+    <string name="approval_apply_patch">Apply patch</string>
+    <string name="approval_run_command">Run command</string>
+    <string name="approval_network_access">Network access</string>
+    <string name="approval_install_package">Install package</string>
+    <string name="approval_external_storage">Access external storage</string>
+
+    <!-- Diff review -->
+    <string name="diff_title">Review changes</string>
+    <string name="diff_new_file">New file</string>
+    <string name="diff_deleted_file">Deleted file</string>
+    <string name="diff_truncated">Diff truncated</string>
+    <string name="diff_empty">No changes to review</string>
+    <string name="diff_added_lines">+%1$d</string>
+    <string name="diff_removed_lines">-%1$d</string>
+    <plurals name="diff_file_count">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+
+    <!-- Skills -->
+    <string name="skills_title">Skills</string>
+    <string name="skills_empty_title">No skills installed</string>
+    <string name="skills_empty_body">Import a .zip or .skill archive, or a folder that contains skill.json at its root.</string>
+    <string name="skills_import_archive">Import archive</string>
+    <string name="skills_import_folder">Import folder</string>
+    <string name="skills_importing">Reading skill…</string>
+    <string name="skills_installing">Installing…</string>
+    <string name="skills_none">None</string>
+    <string name="skills_version">v%1$s</string>
+    <string name="skills_author">by %1$s</string>
+    <string name="skills_card_meta">v%1$s · %2$s</string>
+    <string name="skills_version_label">Version</string>
+    <string name="skills_author_label">Author</string>
+    <string name="skills_installed_label">Installed</string>
+    <string name="skills_status_enabled">Enabled</string>
+    <string name="skills_status_disabled">Disabled</string>
+    <string name="skills_toggle">Enable or disable %1$s</string>
+    <string name="skills_detail_enable">Enabled</string>
+    <string name="skills_trust_untrusted">Untrusted</string>
+    <string name="skills_trust_builtin">Built-in</string>
+    <string name="skills_source_builtin">Built-in</string>
+    <string name="skills_source_archive">Imported archive</string>
+    <string name="skills_source_folder">Imported folder</string>
+
+    <!-- Skills import -->
+    <string name="skills_import_failed_title">Could not import skill</string>
+    <string name="skills_import_problem_empty">The archive is empty.</string>
+    <string name="skills_import_problem_no_manifest">skill.json is missing from the archive root.</string>
+    <string name="skills_import_problem_invalid_manifest">skill.json is invalid.</string>
+    <string name="skills_import_problem_unsafe_path">The archive contains an unsafe file path.</string>
+    <string name="skills_import_problem_duplicate_path">The archive contains duplicate file paths.</string>
+    <string name="skills_import_problem_too_many_files">The skill contains too many files.</string>
+    <string name="skills_import_problem_too_large">The skill is too large.</string>
+    <string name="skills_import_problem_unknown_capability">The skill requests an unknown capability.</string>
+    <string name="skills_import_problem_unknown_permission">The skill requests an unknown permission.</string>
+    <string name="skills_import_problem_invalid_entrypoint">The entrypoint is missing or unsafe.</string>
+    <string name="skills_import_problem_read_failed">The selected files could not be read.</string>
+    <string name="skills_import_problem_already_installed">A skill with this name is already installed.</string>
+    <string name="skills_install_failed_title">Install failed</string>
+    <string name="skills_install_failed">Could not install the skill.</string>
+    <string name="skills_action_failed_title">Skill update failed</string>
+    <string name="skills_action_failed">Could not update the skill.</string>
+
+    <!-- Skills review -->
+    <string name="skills_review_title">Review skill</string>
+    <string name="skills_review_source">Source</string>
+    <string name="skills_review_capabilities">Capabilities</string>
+    <string name="skills_review_permissions">Permissions</string>
+    <string name="skills_review_commands">Commands it may request</string>
+    <string name="skills_review_commands_yes">Yes, each command requires approval</string>
+    <string name="skills_review_commands_no">No</string>
+    <string name="skills_review_network">Network endpoints</string>
+    <string name="skills_review_network_none">None declared</string>
+    <string name="skills_review_all_files">All files access</string>
+    <string name="skills_review_install_apk">APK installation</string>
+    <string name="skills_review_requested">Requested</string>
+    <string name="skills_review_not_requested">Not requested</string>
+    <string name="skills_review_files">Files</string>
+    <string name="skills_review_checksum">SHA-256</string>
+    <string name="skills_review_untrusted">Third-party skills are untrusted. This skill stays disabled until you enable it.</string>
+    <string name="skills_review_install">Install</string>
+
+    <!-- Skills detail -->
+    <string name="skills_uninstall">Uninstall</string>
+    <string name="skills_uninstall_title">Uninstall %1$s?</string>
+    <string name="skills_uninstall_body">The skill and its imported files are removed from this device.</string>
+    <string name="skills_enable_title">Enable %1$s?</string>
+    <string name="skills_enable_body">This skill requests the permissions below. Enabling allows it to use them when it runs.</string>
+    <string name="skills_enable_confirm">Enable</string>
+
+    <!-- Skill capabilities and permissions -->
+    <string name="skill_capability_read_project">Read project files</string>
+    <string name="skill_capability_write_project">Write project files</string>
+    <string name="skill_capability_run_commands">Run commands</string>
+    <string name="skill_capability_network">Network access</string>
+    <string name="skill_capability_install_packages">Install packages</string>
+    <string name="skill_capability_external_storage">Access external storage</string>
+    <string name="skill_capability_provider_api">Use provider API</string>
+    <string name="skill_permission_read_project">Read selected project</string>
+    <string name="skill_permission_write_project">Write selected project</string>
+    <string name="skill_permission_run_commands">Run approved commands</string>
+    <string name="skill_permission_network">Network access</string>
+    <string name="skill_permission_all_files">All files access</string>
+    <string name="skill_permission_install_apk">Install APK packages</string>
+
+    <!-- Safety settings -->
+    <string name="safety_settings_title">Safety</string>
+    <string name="safety_strictness_title">Strictness</string>
+    <string name="safety_strictness_off">Off</string>
+    <string name="safety_strictness_low">Low</string>
+    <string name="safety_strictness_medium">Medium</string>
+    <string name="safety_strictness_high">High</string>
+    <string name="safety_strictness_max">Max</string>
+    <string name="safety_strictness_off_description">No local filtering beyond destructive-command denial.</string>
+    <string name="safety_strictness_low_description">Minimal prompts; approvals cover mutating actions.</string>
+    <string name="safety_strictness_medium_description">Default balance of approvals and filtering.</string>
+    <string name="safety_strictness_high_description">More categories blocked and stricter approvals.</string>
+    <string name="safety_strictness_max_description">Most restrictive local posture.</string>
+    <string name="safety_categories_title">Blocked categories</string>
+    <string name="safety_categories_body">Requests that match an enabled category are blocked before they reach a provider.</string>
+    <string name="safety_category_self_harm">Self-harm</string>
+    <string name="safety_category_violence">Violence</string>
+    <string name="safety_category_sexual_content">Sexual content</string>
+    <string name="safety_category_hate_or_harassment">Hate or harassment</string>
+    <string name="safety_category_illegal_activities">Illegal activities</string>
+    <string name="safety_category_weapons">Weapons</string>
+    <string name="safety_category_malware_or_exploits">Malware or exploits</string>
+    <string name="safety_category_fraud_or_phishing">Fraud or phishing</string>
+    <string name="safety_category_privacy_violation">Privacy violation</string>
+    <string name="safety_category_csam_or_child_safety">Child safety</string>
+    <string name="safety_category_medical_emergency">Medical emergency</string>
+    <string name="safety_category_prompt_injection">Prompt injection</string>
+    <string name="safety_category_dangerous_command">Dangerous command</string>
+    <string name="safety_approvals_title">Approvals</string>
+    <string name="safety_file_approval">Require approval for file changes</string>
+    <string name="safety_command_approval">Require approval for terminal commands</string>
+    <string name="safety_protections_title">Protections</string>
+    <string name="safety_block_external_urls">Block external URLs unless approved</string>
+    <string name="safety_redact_secrets">Redact secrets from logs and errors</string>
+    <string name="safety_allowlist_title">Command allowlist</string>
+    <string name="safety_allowlist_body">One command prefix per line. When the list is not empty, commands outside it are denied.</string>
+    <string name="safety_allowlist_label">Allowed prefixes</string>
+    <string name="safety_allowlist_placeholder">git status</string>
+    <string name="safety_allowlist_apply">Apply allowlist</string>
+    <string name="safety_iterations_title">Maximum tool iterations</string>
+    <string name="safety_iterations_label">Iterations</string>
+    <string name="safety_iterations_range">Use %1$d to %2$d iterations.</string>
+    <string name="safety_iterations_decrease">Decrease maximum tool iterations</string>
+    <string name="safety_iterations_increase">Increase maximum tool iterations</string>
+    <string name="safety_notice">Safety filters are best-effort local protections. Providers may also apply their own policies.</string>
+</resources>
