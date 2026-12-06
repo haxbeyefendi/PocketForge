@@ -95,7 +95,7 @@ object ModelLogoResolver {
         if (profile.kind != ProviderKind.CUSTOM) return null
 
         val uri = runCatching { URI(profile.baseUrl) }.getOrNull() ?: return null
-        val host = uri.host?.removePrefix("[").removeSuffix("]").orEmpty()
+        val host = uri.host?.removePrefix("[")?.removeSuffix("]").orEmpty()
         val hints = "${profile.displayName} ${profile.baseUrl}".lowercase(Locale.ROOT)
         val isOllama = hints.contains("ollama") || uri.port == OLLAMA_DEFAULT_PORT
         return when {

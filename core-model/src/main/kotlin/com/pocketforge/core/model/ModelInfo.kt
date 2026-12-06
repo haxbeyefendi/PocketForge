@@ -1,6 +1,7 @@
 package com.pocketforge.core.model
 
 import com.pocketforge.core.model.provider.ProviderError
+import com.pocketforge.core.model.provider.ProviderErrorKind
 import java.time.Instant
 
 data class ModelInfo(

@@ -7,5 +7,6 @@ kotlin {
 }
 
 dependencies {
+    api(libs.kotlinx.coroutines.core)
     testImplementation(kotlin("test-junit"))
 }
