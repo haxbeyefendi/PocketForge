@@ -121,9 +121,10 @@ fun ProviderProfileCard(
     modifier: Modifier = Modifier,
 ) {
     var menuOpen by remember { mutableStateOf(false) }
+    val keyHint = profile.apiKeyHint
     val keyText = when {
         profile.apiKeyRef == null -> stringResource(R.string.provider_key_missing)
-        profile.apiKeyHint != null -> stringResource(R.string.provider_key_masked, profile.apiKeyHint)
+        keyHint != null -> stringResource(R.string.provider_key_masked, keyHint)
         else -> stringResource(R.string.provider_key_saved)
     }
     val statusText = stringResource(
