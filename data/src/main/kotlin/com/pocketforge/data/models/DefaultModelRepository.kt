@@ -125,7 +125,7 @@ class DefaultModelRepository(
     override suspend fun removeManualModel(profile: ProviderProfile, modelId: String): Boolean =
         dao.deleteModel(profile.id, CachedModelSources.MANUAL, modelId) > 0
 
-    private fun revealKey(reference: String): String? {
+    private suspend fun revealKey(reference: String): String? {
         val key = vault.reveal(reference) ?: return null
         return try {
             key.concatToString()

@@ -102,7 +102,7 @@ abstract class ProviderProfileDatabase : RoomDatabase() {
         fun build(context: Context): ProviderProfileDatabase =
             Room.databaseBuilder(
                 context.applicationContext,
-                ProviderProfileDatabase::class,
+                ProviderProfileDatabase::class.java,
                 DATABASE_NAME,
             )
                 .addMigrations(MIGRATION_1_2, MIGRATION_2_3)

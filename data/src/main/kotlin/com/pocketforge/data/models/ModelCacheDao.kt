@@ -25,7 +25,7 @@ interface ModelCacheDao {
         "DELETE FROM cached_models WHERE providerProfileId = :profileId " +
             "AND source = :source AND modelId = :modelId",
     )
-    suspend fun deleteModel(profileId: String, source: String, modelId: String)
+    suspend fun deleteModel(profileId: String, source: String, modelId: String): Int
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertModels(models: List<CachedModelEntity>)

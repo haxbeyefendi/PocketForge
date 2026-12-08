@@ -34,7 +34,10 @@ val dataModule = module {
     single<SkillDao> { get<ProviderProfileDatabase>().skillDao() }
     single<ModelCacheTransactor> {
         val database = get<ProviderProfileDatabase>()
-        ModelCacheTransactor { block -> database.withTransaction { block() } }
+        object : ModelCacheTransactor {
+            override suspend fun <T> inTransaction(block: suspend () -> T): T =
+                database.withTransaction { block() }
+        }
     }
 
     single<KeyBlobStore> {
